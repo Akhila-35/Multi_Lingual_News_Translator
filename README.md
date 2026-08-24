@@ -1,4 +1,4 @@
-# Multilingual news translator
+# Multi Lingual News Translator
 🛠 Installation
 1. Clone the repository (or download the script)
 git clone https://github.com/your-username/news-translator.git
